@@ -1,7 +1,8 @@
 # Writing tools and review recommendations
 
 **Date:** 13 November 2026  
-**Status:** Recommendations for author review; not an installed workflow.
+**Status:** Initial guidance implemented in the blog and book working copies.
+Independent review calibration and additional tooling remain pending.
 
 ## Recommendation
 
@@ -222,9 +223,37 @@ not authorities for every technical claim they contain.
 | Dean W. Ball | [2023](https://www.hyperdimensional.co/p/2023), 25 March 2026 | Personal history explains intellectual commitments and subsequent decisions. |
 | Dean W. Ball | [The Beauty of Something Grown](https://www.hyperdimensional.co/p/the-beauty-of-something-grown), 16 October 2026 | A recurring image develops from technical framing to political and emotional implication; eloquence does not establish the technical premise. |
 
-## Scope of this delivery
+## Implementation status
 
-This document records proposed changes. It does not change `AGENTS.md`, install
-new reviewers, add scripts or alter the book repository. The companion blog
-revision is separate work and should not be mistaken for a completed pilot of
-these recommendations.
+The recommendations above remain the research record. The author's follow-up
+request authorized an initial implementation:
+
+- The blog's `AGENTS.md` now states the drafting-progression and edit-fidelity
+  guidance and routes sessions to `docs/writing-workflow.md`.
+- Both repositories now wait for the author's explicit request before agent
+  review. The initial automatic-review default interrupted early drafting and
+  was removed after author feedback. When requested, full blog review uses three
+  fresh `general` assignments; the book uses its existing `/review-chapter`
+  procedure. Drafts, outlines and comment passes do not trigger the panel.
+- The book's existing requirements, evidence and style reviewer briefs and
+  shared contract now make passage function, reader cost and potential edit loss
+  explicit. No fourth reviewer or replacement result schema was added.
+- Both statistics scripts now describe their measurements without an
+  AI-authorship inference. The book's output note no longer prescribes a
+  sentence-length distribution. Calculations and output fields are unchanged.
+- The book has a source-linked research note and status entries for this work.
+  Its pinned blog submodule has not been advanced.
+
+These are working-copy changes, not an installed global workflow or a validated
+improvement in writing quality. The new blog draft first received a writer's
+self-review, then a separate three-agent review against a frozen snapshot. The
+argument and voice reviewers returned overlapping optional suggestions; the
+evidence reviewer reported partial coverage because the interview page was
+inaccessible. Criticisms were validated and reduced to one author decision.
+The draft was not edited while author review was in progress.
+
+That exercise tests the dispatch, input separation, result collection and
+validation procedure. It does not establish statistical independence or improved
+writing quality. Author calibration, seeded-case testing and any repetition-report
+tool remain pending. Private source packets and raw review results were kept
+outside this public repository.
