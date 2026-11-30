@@ -30,3 +30,6 @@ styles/
 
 # Python bytecode.
 __pycache__/
+
+# Private review records (writing-tools/reviewers/dispatch.md).
+.local/

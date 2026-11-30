@@ -17,6 +17,10 @@ python = "3.12"
 description = "Download/refresh Vale style packages defined in .vale.ini"
 run = "writing-tools/scripts/vale-sync"
 
+[tasks.opencode-sync]
+description = "Write the shared OpenCode reviewers and /review-writing into opencode.jsonc"
+run = "writing-tools/scripts/opencode-sync"
+
 [tasks.lint-prose]
 description = "Deterministic prose + AI-tell lint (Layer 1; fix these)"
 usage = '''
