@@ -1,0 +1,3 @@
+[submodule "writing-tools"]
+	path = writing-tools
+	url = https://github.com/michaelquinn32/writing-tools.git

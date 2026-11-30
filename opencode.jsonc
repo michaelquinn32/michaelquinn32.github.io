@@ -1,0 +1,151 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agents": {
+    "requirements-reviewer": {
+      "description": "Reviews a draft against its agreed requirements, testing structure and argument quality. Read-only.",
+      "mode": "subagent",
+      "system": "{file:writing-tools/reviewers/requirements-and-argument.md}",
+      "permissions": [
+        {
+          "action": "*",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "read",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "glob",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "grep",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "external_directory",
+          "resource": "~/personal/*",
+          "effect": "allow"
+        },
+        {
+          "action": "read",
+          "resource": "*.env",
+          "effect": "deny"
+        },
+        {
+          "action": "read",
+          "resource": "*.env.*",
+          "effect": "deny"
+        }
+      ]
+    },
+    "evidence-reviewer": {
+      "description": "Checks a draft's factual claims, citations, research interpretation and provenance against sources. Read-only.",
+      "mode": "subagent",
+      "system": "{file:writing-tools/reviewers/evidence-and-provenance.md}",
+      "permissions": [
+        {
+          "action": "*",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "read",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "glob",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "grep",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "webfetch",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "websearch",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "external_directory",
+          "resource": "~/personal/*",
+          "effect": "allow"
+        },
+        {
+          "action": "read",
+          "resource": "*.env",
+          "effect": "deny"
+        },
+        {
+          "action": "read",
+          "resource": "*.env.*",
+          "effect": "deny"
+        }
+      ]
+    },
+    "style-reviewer": {
+      "description": "Reviews a draft against the shared voice guide and the project's intended reader. Read-only.",
+      "mode": "subagent",
+      "system": "{file:writing-tools/reviewers/style-and-reader.md}",
+      "permissions": [
+        {
+          "action": "*",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "read",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "glob",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "grep",
+          "resource": "*",
+          "effect": "allow"
+        },
+        {
+          "action": "external_directory",
+          "resource": "~/personal/*",
+          "effect": "allow"
+        },
+        {
+          "action": "read",
+          "resource": "*.env",
+          "effect": "deny"
+        },
+        {
+          "action": "read",
+          "resource": "*.env.*",
+          "effect": "deny"
+        }
+      ]
+    }
+  },
+  "commands": {
+    "review-writing": {
+      "description": "Review a draft on request with the three read-only reviewers, validate findings and save a report. Does not edit the draft.",
+      "template": "{file:writing-tools/reviewers/dispatch.md}",
+      "subagent": false
+    }
+  },
+  "instructions": [
+    "writing-tools/guides/voice.md"
+  ]
+}

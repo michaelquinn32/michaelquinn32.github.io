@@ -38,7 +38,7 @@ plugins:
   - jemoji
 
 include: ["_pages"]
-exclude: ["post-elements/", "vendor"]
+exclude: ["post-elements/", "vendor", "writing-tools/", "styles/", "opencode.jsonc", ".local/"]
 github: [metadata]
 
 author:
