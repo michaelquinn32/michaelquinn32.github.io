@@ -3,10 +3,9 @@
 
 Signal, not a gate. Complements Vale by computing what Vale's `metric` extension
 cannot: the distribution of sentence lengths (mean, standard deviation, min/max,
-and how many sentences run long). Michael's voice guide prizes "burstiness,"
-short punches alternating with long explanatory sentences, so a low standard
-deviation is a real style signal (and a mild AI tell). Also reports a couple of
-readability grades for trend.
+and how many sentences run long). Also reports readability grades for trend.
+These measurements describe the draft; they do not establish voice quality or
+AI authorship. There are no required sentence-length quotas or variation targets.
 
 Pure stdlib, offline, no ML. Usage:
 

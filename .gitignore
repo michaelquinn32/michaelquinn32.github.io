@@ -31,3 +31,6 @@ styles/*
 styles/config/*
 !styles/config/vocabularies/
 !styles/Blog/
+
+# Python bytecode.
+__pycache__/

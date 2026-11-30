@@ -118,6 +118,44 @@ build this movement, not a required opening or permission to invent experience.
 
 Michael talks to the reader as an engaged practitioner: personal, expressive and willing to argue a position, with evidence where it matters and room for a thought to develop.
 
+### Drafting and revision
+
+Before drafting, identify the reader, the question the piece explores and the
+change in understanding it should produce. Sketch the important turns, not a
+fixed number of sections. Let examples, evidence and objections create a reason
+for the next idea. Do not optimize isolated paragraphs before the argument works.
+
+Vary what the prose does, not just sentence length. An example can establish a
+distinction before naming it; a question can expose what an explanation has not
+answered; a later return can change the significance of an earlier image. These
+are available techniques, not a pattern every essay must perform. Borrow
+techniques from other writers, not their distinctive voice or phrasing.
+
+When returning to an idea, supply orientation, development, an application or a
+payoff. If the return adds nothing, merge or remove it; synonyms do not repair
+conceptual duplication. Keep stable names for stable concepts. Let an important
+objection change or bound the argument rather than merely acknowledge it.
+
+Before recommending a cut, read the whole piece and explain the passage's job,
+the concrete reader cost and what the edit could lose. Distinguish redundant
+restatement from a useful reminder. Preserve facts, uncertainty, author stance
+and the connections between paragraphs when revising. "AI-sounding," "too long"
+or "too much meta-commentary" is not a sufficient explanation.
+
+Use [the writing workflow](docs/writing-workflow.md) for source preparation,
+separate review assignments, edit validation and the full-draft author handoff.
+This guide remains the voice authority; the workflow does not replace it.
+
+Run agent review only when Michael explicitly requests it. A new draft, outline,
+set of bullet points, revision or author-comment pass is not a review trigger.
+Keep drafting moving; use only the targeted factual or mechanical checks needed
+for the edit, not a full panel or prose-lint cycle after every change. When review
+is requested, follow the writing workflow and the requested scope. An assigned
+reviewer must not dispatch another panel. Report unavailable reviewers rather
+than silently claim completion. Opening tuicr for Michael is not agent review.
+The repository-local `/review-writing <draft-path>` command runs the requested
+procedure without editing the draft.
+
 ### Code Snippets
 
 - Use fenced code blocks with language specifiers (```python, ```yaml, etc.)
@@ -282,6 +320,13 @@ Some rules are disabled in `.vale.ini` on purpose, and should stay disabled:
 Note on spelling: `Vale.Spelling` flags technical terms and names (Bazel, Terraform, Clippy,
 Starlark, Dafny, Delphos, and so on). Maintain the accept-list at `styles/config/vocabularies/Blog/accept.txt`
 rather than silencing the check wholesale.
+
+The Vale configuration also includes [Deslop v0.3.0](https://github.com/JMill/deslop/tree/v0.3.0).
+Treat its lexical and structural matches as advisory, not proof of poor writing or
+machine authorship. House voice takes precedence over generic anti-slop prescriptions.
+Explain a passage's cost to the reader before changing it; preserve useful signposting,
+meaningful contrasts, justified uncertainty and faithful quotations. Do not apply automatic
+word substitutions or count overlapping lint reports as separate writing problems.
 
 Treat `ai-tells` findings as a prompt to reread, not an automatic rewrite: the ruleset assumes
 a docs register, and this blog is more personal, so some flags (a deliberate tricolon, an
