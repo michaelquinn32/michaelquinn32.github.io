@@ -10,7 +10,7 @@ file and the requested scope. With no path, use the document clearly identified
 in the current conversation; if the target is ambiguous, ask and stop. Do not
 choose the newest file or expand a section review into a full-draft review.
 
-Read `AGENTS.md` and `docs/writing-workflow.md` from this checkout. Follow the
+Read `AGENTS.md` and `writing-tools/guides/writing-workflow.md` from this checkout. Follow the
 requested-review procedure there: freeze the target and guidance, prepare the
 separate input packets, dispatch the argument, evidence and reader-experience
 assignments, retain their results and validate the criticisms.
