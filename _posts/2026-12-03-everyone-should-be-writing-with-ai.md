@@ -13,7 +13,7 @@ toc_sticky: true
 image: /images/caxton-printing-press.jpg
 header:
   image: /images/caxton-printing-press.jpg
-  caption: "After Daniel Maclise, *Caxton Showing the First Specimen of His Printing to King Edward IV at the Almonry, Westminster* (1851). Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Daniel_Maclise_-_Caxton_Showing_the_First_Specimen_of_His_Printing_to_King_Edward_IV_at_the_Almonry,_Westminster.jpg)."
+  caption: "Daniel Maclise, *Caxton Showing the First Specimen of His Printing to King Edward IV at the Almonry, Westminster* (1851). Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Daniel_Maclise_-_Caxton_Showing_the_First_Specimen_of_His_Printing_to_King_Edward_IV_at_the_Almonry,_Westminster.jpg)."
 ---
 
 <div class="callout" markdown="1">
