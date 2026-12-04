@@ -537,3 +537,34 @@ $services-max-width: 1120px;
     line-height: 1.6;
   }
 }
+
+// ---------------------------------------------------------------------------
+// Callout: a full-size note with a title bar, used for announcements in posts.
+// Unlike the theme's .notice classes, the body keeps the normal text size.
+// ---------------------------------------------------------------------------
+.callout {
+  margin: 1.5em 0 2em;
+  background-color: #262626;
+  border: 1px solid #3d3d3d;
+  border-left: 4px solid #00adb5;
+  border-radius: 6px;
+  overflow: hidden;
+
+  .callout__title {
+    margin: 0 !important;
+    padding: 0.55em 1.1em;
+    background-color: rgba(#00adb5, 0.14);
+    color: #fff;
+    font-weight: 700;
+
+    i {
+      margin-right: 0.35em;
+      color: #00adb5;
+    }
+  }
+
+  > p:not(.callout__title) {
+    margin: 0;
+    padding: 0.8em 1.1em 1em;
+  }
+}
