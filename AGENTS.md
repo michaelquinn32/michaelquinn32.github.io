@@ -59,7 +59,7 @@ change it in the writing-tools repository, not here. Drafting practice is in
 `writing-tools/guides/writing-workflow.md`.
 
 Review runs only when Michael explicitly requests it, through the shared procedure
-in `writing-tools/reviewers/dispatch.md`: `/review-writing <draft-path>`. The blog
+in `writing-tools/reviewers/dispatch.md`: `/review-writing <draft-path>` in OpenCode, `/writing:review-writing <draft-path>` in Claude Code. The blog
 supplies these inputs to it:
 
 - **Intended reader:** the reader named in the post's brief; if none is recorded, ask the author.
