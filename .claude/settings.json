@@ -1,0 +1,13 @@
+{
+  "enabledPlugins": {
+    "writing@writing-tools": true
+  },
+  "extraKnownMarketplaces": {
+    "writing-tools": {
+      "source": {
+        "source": "github",
+        "repo": "michaelquinn32/writing-tools"
+      }
+    }
+  }
+}
