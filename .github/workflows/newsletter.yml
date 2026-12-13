@@ -29,7 +29,7 @@ jobs:
             echo "posts=${{ inputs.post_path }}" >> $GITHUB_OUTPUT
             echo "count=1" >> $GITHUB_OUTPUT
           else
-            NEW_POSTS=$(git diff --name-only HEAD~1 HEAD -- '_posts/*.md' 2>/dev/null || echo "")
+            NEW_POSTS=$(git diff --diff-filter=A --name-only HEAD~1 HEAD -- '_posts/*.md' 2>/dev/null || echo "")
             
             if [ -z "$NEW_POSTS" ]; then
               echo "No new posts detected"

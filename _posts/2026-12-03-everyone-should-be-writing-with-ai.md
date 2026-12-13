@@ -20,7 +20,7 @@ header:
 <p class="callout__title"><i class="fas fa-bullhorn" aria-hidden="true"></i> First, some news!</p>
 
 I'm writing a book, *AI for Knowledge Work*, about how professionals can work with AI
-agents, and its first part is now online at
+agents, and the first six chapters (including [Chapter 5, "Writing with AI"](https://ai-for-knowledge-work.com/writing-with-ai.html)) are now online at
 [ai-for-knowledge-work.com](https://ai-for-knowledge-work.com). This post argues one of its
 central points. [More about the book](#about-the-book) at the end.
 
@@ -325,14 +325,15 @@ This post argues one of the central points of a book I'm writing, *AI for Knowle
 Its argument is that the scarce skill is no longer typing. It's delegation, task design and review,
 management skills professionals have practiced for decades.
 
-The book is public. I'm publishing it in batches at
-[ai-for-knowledge-work.com](https://ai-for-knowledge-work.com), with everything published
-in a public [GitHub repository](https://github.com/michaelquinn32/ai-for-knowledge-work).
-The first batch is done: the introduction and the three chapters of Part 1. Part 2, with a
-chapter on writing with AI *well*, is next. Once the book is complete, I'll try to get it
-onto Leanpub. It stays free. I'm writing it with AI, the same way I wrote this post, and I
-expect it to keep changing. I'm also looking into ways to make it work better with agents,
-so you can load it into your own tools. Stay tuned.
+The book is public. I'm publishing it as chapters finish at
+[ai-for-knowledge-work.com](https://ai-for-knowledge-work.com), with the sample files and
+skills in a public [GitHub repository](https://github.com/michaelquinn32/ai-for-knowledge-work).
+The Introduction, Part I and the first two chapters of Part II (including
+["Writing with AI"](https://ai-for-knowledge-work.com/writing-with-ai.html)) are online now,
+and every chapter is also listed in [`llms.txt`](https://ai-for-knowledge-work.com/llms.txt)
+as plain Markdown so you can load it straight into your own agent. Once the book is
+complete, I'll publish it on Leanpub too; the website stays free. I'm writing it with AI,
+the same way I wrote this post, and I expect it to keep changing.
 
 ## Tools Used
 
