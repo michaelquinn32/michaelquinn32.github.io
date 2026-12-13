@@ -5,6 +5,8 @@ main:
     url: /about-me/
   - title: Blog
     url: /blog/
+  - title: Book
+    url: https://ai-for-knowledge-work.com
   - title: Work with me
     url: /services/
   - title: My Projects

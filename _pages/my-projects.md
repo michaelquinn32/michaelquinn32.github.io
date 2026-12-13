@@ -1,7 +1,7 @@
 ---
 title: My Projects
-modified: 2026-04-20
-excerpt: "Michael's ongoing and occassionally updated projects."
+modified: 2026-12-13
+excerpt: "Michael's ongoing and occasionally updated projects."
 permalink: /my-projects/
 author_profile: true
 classes: wide
@@ -9,6 +9,12 @@ header:
     image: /images/projects_main.jpg
     caption: "Photo credit: Michael Quinn"
 ---
+
+## AI for Knowledge Work
+
+[*AI for Knowledge Work*](https://ai-for-knowledge-work.com) is an open, work-in-progress book about delegating real work to AI agents, borrowing the task-scoping, version-history and review habits that transformed software engineering first and adapting them for lawyers, accountants, consultants and analysts. Every finished chapter is free to read on the web and available as plain Markdown via [`llms.txt`](https://ai-for-knowledge-work.com/llms.txt).
+
+[View the sample exercises and skills on GitHub](https://github.com/michaelquinn32/ai-for-knowledge-work).
 
 ## AI Matrix Live
 
