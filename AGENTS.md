@@ -5,7 +5,7 @@ This file provides context for AI agents working on this Jekyll blog.
 ## Repository workflow
 
 This is a personal, non-SOC repository. Commits do not require a Linear issue.
-Use a feature branch and signed commits. The Delphos-configured `gw` does not
+Use a feature branch; commits are not signed (see `~/personal/CLAUDE.md`). The Delphos-configured `gw` does not
 manage this repository; use `git worktree` with an explicit repository path.
 Commit only the requested work and preserve unrelated changes.
 
