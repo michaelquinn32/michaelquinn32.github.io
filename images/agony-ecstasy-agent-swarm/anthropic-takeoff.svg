@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="470" viewBox="0 0 1080 470" role="img" aria-labelledby="takeoff-title takeoff-desc">
+  <title id="takeoff-title">The 2026 agentic takeoff in Anthropic's internal data</title>
+  <desc id="takeoff-desc">A two-panel chart of Anthropic's 2026 internal engineering metrics. Left panel: between June and October 2026, monthly merged changes across Claude Code and its apps grew more than sevenfold from 13,362 to 100,788 while reverts per 1,000 changes fell two-thirds from 4.9 to 1.6. Right panel: by October 2026, share of tasks at Automation Level 4 reached 78 percent for Analyze, 74 percent for Build, 70 percent for Communicate and 64 percent for Run, compared with 32 percent for Design and 14 percent for Decide.</desc>
+
+  <!-- Outer card -->
+  <rect width="1080" height="470" rx="16" fill="#181c24" stroke="#334155" stroke-width="1.5"/>
+
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+    <!-- Top Header -->
+    <text x="36" y="44" fill="#f8fafc" font-size="22" font-weight="700">The 2026 Takeoff: Execution Scaled, Judgment Remained the Bottleneck</text>
+    <text x="36" y="68" fill="#94a3b8" font-size="14">Anthropic internal engineering and AI research metrics, June to October 2026</text>
+
+    <!-- LEFT PANEL: Volume vs Defect Rate -->
+    <rect x="36" y="88" width="486" height="330" rx="12" fill="#212733" stroke="#334155" stroke-width="1.2"/>
+    <text x="58" y="118" fill="#f1f5f9" font-size="16" font-weight="700">Claude Code &amp; Apps: Volume vs. Revert Rate</text>
+    <text x="58" y="138" fill="#94a3b8" font-size="13">June 2026 compared with October 2026</text>
+
+    <!-- Metric 1: Monthly Merged Changes -->
+    <text x="58" y="176" fill="#cbd5e1" font-size="13" font-weight="600">Monthly merged changes</text>
+    <rect x="382" y="160" width="118" height="22" rx="11" fill="#0c4a6e"/>
+    <text x="441" y="175" fill="#7dd3fc" font-size="12" font-weight="700" text-anchor="middle">&gt;7x volume</text>
+
+    <!-- June bar (13,362 / 100,788 = 13.3% of 320px = 43px) -->
+    <text x="58" y="206" fill="#94a3b8" font-size="13">Jun</text>
+    <rect x="96" y="191" width="320" height="20" rx="4" fill="#151922"/>
+    <rect x="96" y="191" width="43" height="20" rx="4" fill="#475569"/>
+    <text x="426" y="206" fill="#cbd5e1" font-size="13" font-weight="600">13,362</text>
+
+    <!-- Oct bar (100,788 = 320px) -->
+    <text x="58" y="236" fill="#f8fafc" font-size="13" font-weight="600">Oct</text>
+    <rect x="96" y="221" width="320" height="20" rx="4" fill="#38bdf8"/>
+    <text x="426" y="236" fill="#f8fafc" font-size="13" font-weight="700">100,788</text>
+
+    <!-- Divider -->
+    <line x1="58" y1="264" x2="500" y2="264" stroke="#334155" stroke-width="1"/>
+
+    <!-- Metric 2: Reverts per 1,000 changes -->
+    <text x="58" y="294" fill="#cbd5e1" font-size="13" font-weight="600">Reverts per 1,000 merged changes</text>
+    <rect x="372" y="278" width="128" height="22" rx="11" fill="#064e3b"/>
+    <text x="436" y="293" fill="#6ee7b7" font-size="12" font-weight="700" text-anchor="middle">Down two-thirds</text>
+
+    <!-- June bar (4.9 out of 5.0 = 314px) -->
+    <text x="58" y="324" fill="#94a3b8" font-size="13">Jun</text>
+    <rect x="96" y="309" width="320" height="20" rx="4" fill="#151922"/>
+    <rect x="96" y="309" width="314" height="20" rx="4" fill="#64748b"/>
+    <text x="426" y="324" fill="#cbd5e1" font-size="13" font-weight="600">4.9</text>
+
+    <!-- Oct bar (1.6 out of 5.0 = 102px) -->
+    <text x="58" y="354" fill="#f8fafc" font-size="13" font-weight="600">Oct</text>
+    <rect x="96" y="339" width="320" height="20" rx="4" fill="#151922"/>
+    <rect x="96" y="339" width="102" height="20" rx="4" fill="#10b981"/>
+    <text x="426" y="354" fill="#6ee7b7" font-size="13" font-weight="700">1.6</text>
+
+    <!-- Footnote inside left panel -->
+    <text x="58" y="394" fill="#94a3b8" font-size="12">Automated agent review cut the rate per 1,000 changes even as</text>
+    <text x="58" y="409" fill="#94a3b8" font-size="12">total reverts rose alongside the larger volume.</text>
+
+    <!-- RIGHT PANEL: Automation Level 4 by Task Type -->
+    <rect x="546" y="88" width="498" height="330" rx="12" fill="#212733" stroke="#334155" stroke-width="1.2"/>
+    <text x="568" y="118" fill="#f1f5f9" font-size="16" font-weight="700">Tasks at Automation Level 4 (Oct 2026)</text>
+    <text x="568" y="138" fill="#94a3b8" font-size="13">Humans supervise while AI executes end to end</text>
+
+    <!-- Vertical Grid Lines (bar area x=676..976, width=300px => 3px per %) -->
+    <g stroke="#2d3545" stroke-width="1" stroke-dasharray="3 3">
+      <line x1="751" y1="154" x2="751" y2="352"/>
+      <line x1="826" y1="154" x2="826" y2="352"/>
+      <line x1="901" y1="154" x2="901" y2="352"/>
+      <line x1="976" y1="154" x2="976" y2="352"/>
+    </g>
+
+    <!-- Bars -->
+    <!-- Analyze 78% (234px) -->
+    <text x="664" y="178" fill="#e2e8f0" font-size="13" font-weight="600" text-anchor="end">Analyze</text>
+    <rect x="676" y="163" width="300" height="20" rx="4" fill="#151922"/>
+    <rect x="676" y="163" width="234" height="20" rx="4" fill="#38bdf8"/>
+    <text x="986" y="178" fill="#f8fafc" font-size="13" font-weight="700">78%</text>
+
+    <!-- Build 74% (222px) -->
+    <text x="664" y="210" fill="#e2e8f0" font-size="13" font-weight="600" text-anchor="end">Build</text>
+    <rect x="676" y="195" width="300" height="20" rx="4" fill="#151922"/>
+    <rect x="676" y="195" width="222" height="20" rx="4" fill="#38bdf8"/>
+    <text x="986" y="210" fill="#f8fafc" font-size="13" font-weight="700">74%</text>
+
+    <!-- Communicate 70% (210px) -->
+    <text x="664" y="242" fill="#e2e8f0" font-size="13" font-weight="600" text-anchor="end">Communicate</text>
+    <rect x="676" y="227" width="300" height="20" rx="4" fill="#151922"/>
+    <rect x="676" y="227" width="210" height="20" rx="4" fill="#38bdf8"/>
+    <text x="986" y="242" fill="#f8fafc" font-size="13" font-weight="700">70%</text>
+
+    <!-- Run 64% (192px) -->
+    <text x="664" y="274" fill="#e2e8f0" font-size="13" font-weight="600" text-anchor="end">Run</text>
+    <rect x="676" y="259" width="300" height="20" rx="4" fill="#151922"/>
+    <rect x="676" y="259" width="192" height="20" rx="4" fill="#38bdf8"/>
+    <text x="986" y="274" fill="#f8fafc" font-size="13" font-weight="700">64%</text>
+
+    <!-- Design 32% (96px) -->
+    <text x="664" y="306" fill="#fde68a" font-size="13" font-weight="700" text-anchor="end">Design</text>
+    <rect x="676" y="291" width="300" height="20" rx="4" fill="#151922"/>
+    <rect x="676" y="291" width="96" height="20" rx="4" fill="#f59e0b"/>
+    <text x="986" y="306" fill="#fde68a" font-size="13" font-weight="700">32%</text>
+
+    <!-- Decide 14% (42px) -->
+    <text x="664" y="338" fill="#fdba74" font-size="13" font-weight="700" text-anchor="end">Decide</text>
+    <rect x="676" y="323" width="300" height="20" rx="4" fill="#151922"/>
+    <rect x="676" y="323" width="42" height="20" rx="4" fill="#f97316"/>
+    <text x="986" y="338" fill="#fdba74" font-size="13" font-weight="700">14%</text>
+
+    <!-- Axis labels -->
+    <g fill="#64748b" font-size="11" text-anchor="middle">
+      <text x="676" y="366">0%</text>
+      <text x="751" y="366">25%</text>
+      <text x="826" y="366">50%</text>
+      <text x="901" y="366">75%</text>
+      <text x="976" y="366">100%</text>
+    </g>
+
+    <!-- Legend / takeaway inside right panel -->
+    <rect x="568" y="384" width="10" height="10" rx="2" fill="#38bdf8"/>
+    <text x="584" y="393" fill="#cbd5e1" font-size="12">Execution largely automated</text>
+    <rect x="768" y="384" width="10" height="10" rx="2" fill="#f97316"/>
+    <text x="784" y="393" fill="#fdba74" font-size="12">Human leverage bottleneck</text>
+
+    <!-- Bottom source footer -->
+    <text x="36" y="448" fill="#64748b" font-size="12">Sources: Anthropic, "Our PRs doubled every 45 days" (Nov 2026) and "How AI is changing AI research" (Dec 21, 2026).</text>
+  </g>
+</svg>

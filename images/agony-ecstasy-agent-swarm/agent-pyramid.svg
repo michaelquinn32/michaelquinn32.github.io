@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="590" viewBox="0 0 1080 590" role="img" aria-labelledby="title description">
+  <title id="title">An agentic engineering pyramid</title>
+  <desc id="description">A four-tier supervision pyramid. At the top is the human VP of Agentic Engineering, connected to a Chief of Staff with a status dashboard and decision inbox. Below sit two Herdr workspaces representing separate epics, each containing a normal-model Supervisor, a frontier-model Designer and three small-model Workers.</desc>
+  <rect width="1080" height="590" rx="16" fill="#ffffff"/>
+  <g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">
+    <!-- Connectors: Top to Chief of Staff -->
+    <g fill="none" stroke="#64748b" stroke-width="2.5" stroke-linejoin="round">
+      <path d="M540 110 V150"/>
+      <!-- Chief of Staff to Workspaces -->
+      <path d="M540 228 V252 M284 252 H796 M284 252 V276 M796 252 V276"/>
+    </g>
+
+    <!-- Tier 1: Human VP -->
+    <rect x="310" y="34" width="460" height="76" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="540" y="66" fill="#1e3a5f" font-size="22" font-weight="700">VP of Agentic Engineering (You)</text>
+    <text x="540" y="92" fill="#1e40af" font-size="16">Goals, trade-offs and irreversible decisions</text>
+
+    <!-- Tier 2: Chief of Staff -->
+    <rect x="190" y="150" width="700" height="78" rx="12" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+    <text x="540" y="182" fill="#4c1d95" font-size="21" font-weight="700">Chief of Staff + Status Dashboard &amp; Decision Inbox</text>
+    <text x="540" y="208" fill="#5b21b6" font-size="16">Synthesizes state across workstreams, surfaces decisions and nudges supervisors</text>
+
+    <!-- Tier 3 & 4: Left Workspace (Epic A) -->
+    <rect x="44" y="276" width="480" height="260" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 5"/>
+    <text x="284" y="304" fill="#334155" font-size="17" font-weight="700">Herdr Workspace: Epic A (agents manage tabs)</text>
+
+    <!-- Left Workspace internal connectors -->
+    <g fill="none" stroke="#64748b" stroke-width="2" stroke-linejoin="round">
+      <!-- Supervisor <-> Designer -->
+      <path d="M270 364 H300"/>
+      <!-- Supervisor -> Workers -->
+      <path d="M168 402 V424 M118 424 H450 M118 424 V444 M284 424 V444 M450 424 V444"/>
+    </g>
+    <!-- Dotted escalation to Designer -->
+    <path d="M402 402 V424" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="4 4"/>
+
+    <!-- Left Supervisor -->
+    <rect x="66" y="324" width="204" height="78" rx="10" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+    <text x="168" y="356" fill="#134e4a" font-size="19" font-weight="700">Supervisor</text>
+    <text x="168" y="380" fill="#115e59" font-size="14">Normal model · coordinates</text>
+
+    <!-- Left Designer -->
+    <rect x="300" y="324" width="204" height="78" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+    <text x="402" y="356" fill="#78350f" font-size="19" font-weight="700">Designer</text>
+    <text x="402" y="380" fill="#92400e" font-size="14">Frontier model · epic design</text>
+
+    <!-- Left Workers -->
+    <g fill="#ffedd5" stroke="#c2410c" stroke-width="2">
+      <rect x="66" y="444" width="132" height="60" rx="9"/>
+      <rect x="218" y="444" width="132" height="60" rx="9"/>
+      <rect x="370" y="444" width="132" height="60" rx="9"/>
+    </g>
+    <g fill="#7c2d12" font-size="16" font-weight="600">
+      <text x="132" y="472">Worker 1</text>
+      <text x="284" y="472">Worker 2</text>
+      <text x="436" y="472">Worker 3</text>
+    </g>
+    <g fill="#9a3412" font-size="13">
+      <text x="132" y="492">Small model</text>
+      <text x="284" y="492">Small model</text>
+      <text x="436" y="492">Small model</text>
+    </g>
+
+    <!-- Tier 3 & 4: Right Workspace (Epic B) -->
+    <rect x="556" y="276" width="480" height="260" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 5"/>
+    <text x="796" y="304" fill="#334155" font-size="17" font-weight="700">Herdr Workspace: Epic B (agents manage tabs)</text>
+
+    <!-- Right Workspace internal connectors -->
+    <g fill="none" stroke="#64748b" stroke-width="2" stroke-linejoin="round">
+      <path d="M782 364 H812"/>
+      <path d="M680 402 V424 M630 424 H962 M630 424 V444 M796 424 V444 M962 424 V444"/>
+    </g>
+    <path d="M914 402 V424" fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="4 4"/>
+
+    <!-- Right Supervisor -->
+    <rect x="578" y="324" width="204" height="78" rx="10" fill="#ccfbf1" stroke="#0f766e" stroke-width="2"/>
+    <text x="680" y="356" fill="#134e4a" font-size="19" font-weight="700">Supervisor</text>
+    <text x="680" y="380" fill="#115e59" font-size="14">Normal model · coordinates</text>
+
+    <!-- Right Designer -->
+    <rect x="812" y="324" width="204" height="78" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+    <text x="914" y="356" fill="#78350f" font-size="19" font-weight="700">Designer</text>
+    <text x="914" y="380" fill="#92400e" font-size="14">Frontier model · epic design</text>
+
+    <!-- Right Workers -->
+    <g fill="#ffedd5" stroke="#c2410c" stroke-width="2">
+      <rect x="578" y="444" width="132" height="60" rx="9"/>
+      <rect x="730" y="444" width="132" height="60" rx="9"/>
+      <rect x="882" y="444" width="132" height="60" rx="9"/>
+    </g>
+    <g fill="#7c2d12" font-size="16" font-weight="600">
+      <text x="644" y="472">Worker 1</text>
+      <text x="796" y="472">Worker 2</text>
+      <text x="948" y="472">Worker 3</text>
+    </g>
+    <g fill="#9a3412" font-size="13">
+      <text x="644" y="492">Small model</text>
+      <text x="796" y="492">Small model</text>
+      <text x="948" y="492">Small model</text>
+    </g>
+
+    <!-- Bottom caption -->
+    <text x="540" y="568" fill="#475569" font-size="16" font-weight="500">Model capability scales with ambiguity; human attention stays focused on goals and irreversible calls</text>
+  </g>
+</svg>
